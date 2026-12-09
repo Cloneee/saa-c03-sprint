@@ -22,6 +22,7 @@ Isolated      Independent DCs      CDN endpoints
 ## 📊 Quick Reference Tables
 
 ### Region Selection Criteria (CPAS)
+
 | Factor | Question to Ask |
 |--------|----------------|
 | **C**ompliance | Data sovereignty laws? |
@@ -30,6 +31,7 @@ Isolated      Independent DCs      CDN endpoints
 | **S**pending | What's the cost? |
 
 ### Well-Architected Framework - 6 Pillars (OSCRPS)
+
 | Pillar | Key Question | Quick Tip |
 |--------|--------------|-----------|
 | **O**perational Excellence | Run & monitor? | Automate everything |
@@ -67,6 +69,7 @@ CUSTOMER RESPONSIBILITY (Security IN the cloud)
 ```
 
 ### 3. AWS Management Tools - Quick Pick
+
 | Tool | Best For | Exam Scenario |
 |------|----------|---------------|
 | Console | Visual, learning | One-time tasks |
@@ -127,6 +130,7 @@ Root (Organization)
 ```
 
 **Common SCP Use Cases:**
+
 | Scenario | SCP Action |
 |----------|------------|
 | Restrict to specific regions | Deny all actions outside allowed regions |
@@ -149,6 +153,7 @@ Root (Organization)
 ```
 
 ### Control Tower vs Organizations
+
 | Feature | Organizations | Control Tower |
 |---------|---------------|---------------|
 | Setup | Manual | Automated (minutes) |

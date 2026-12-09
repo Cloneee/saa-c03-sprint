@@ -350,6 +350,7 @@ D. Deploy EKS in AWS and connect via VPN
 - No integrated tooling or support
 
 **Comparison**:
+
 | Feature | EKS Cloud | EKS Anywhere | EKS Distro |
 |---------|-----------|--------------|------------|
 | Control Plane | AWS manages | AWS tooling | You manage |
@@ -1543,6 +1544,7 @@ aws ec2 create-tags \
 - Download cost reports (CSV)
 
 **Example Report**:
+
 | Account | Environment | Department | NAT Gateway Cost |
 |---------|-------------|------------|------------------|
 | 222222 | Development | Engineering | $45.20 |

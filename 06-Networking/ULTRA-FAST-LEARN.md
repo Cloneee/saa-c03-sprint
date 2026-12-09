@@ -54,6 +54,7 @@
 - Custom NACL: Deny all in/out
 
 ### SG vs NACL
+
 | Feature | Security Group | NACL |
 |---------|----------------|------|
 | Level | Instance | Subnet |

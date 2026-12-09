@@ -16,6 +16,7 @@
 2. **Multiple Response**: 2+ correct answers out of 5+
 
 ### Exam Domains
+
 | Domain | Weight |
 |--------|--------|
 | 1. Design Secure Architectures | 30% |

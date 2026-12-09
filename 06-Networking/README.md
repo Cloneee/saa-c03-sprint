@@ -61,6 +61,7 @@ Networking is a critical component of AWS Solutions Architecture. This module co
 - High availability within AZ (create in multiple AZs for redundancy)
 
 **NAT Gateway vs NAT Instance**:
+
 | Feature | NAT Gateway | NAT Instance |
 |---------|-------------|--------------|
 | Managed | AWS managed | Self-managed |
@@ -124,6 +125,7 @@ All traffic All       All     0.0.0.0/0
 - Custom NACL **denies all** inbound/outbound by default
 
 **NACL vs Security Group**:
+
 | Feature | NACL | Security Group |
 |---------|------|----------------|
 | Level | Subnet | Instance |
@@ -395,6 +397,7 @@ Record 3: 10% traffic (weight 10)
 - Use AWS Account (root) or CloudFront Key Pairs (not recommended)
 
 **CloudFront vs S3 Pre-Signed URL**:
+
 | CloudFront Signed URL | S3 Pre-Signed URL |
 |----------------------|-------------------|
 | Access to path (multiple files) | Access to individual file |

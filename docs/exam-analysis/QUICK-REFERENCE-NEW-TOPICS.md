@@ -51,6 +51,7 @@ This document provides a quick reference for the critical topics that were added
 ## 🏗️ AWS Control Tower
 
 ### When to Use
+
 | Control Tower | Manual Organizations |
 |---------------|---------------------|
 | Quick setup (hours) | Custom setup (days) |

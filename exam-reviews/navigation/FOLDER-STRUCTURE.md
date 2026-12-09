@@ -90,6 +90,7 @@ exam-reviews/
 ## 📊 File Size & Read Time Comparison
 
 ### Navigation Files
+
 | File | Size | Typical Read Time |
 |------|------|-------------------|
 | 00-CATEGORIZATION-INDEX.md | Large | 20-30 min (reference) |
@@ -100,6 +101,7 @@ exam-reviews/
 | CONDENSED-REVIEWS-README.md | Medium | 10 min |
 
 ### Study Materials
+
 | File Type | Avg Size | Avg Read Time | Total Time for All |
 |-----------|----------|---------------|-------------------|
 | Quick Reference | Medium | 17.5 min | 35 min |

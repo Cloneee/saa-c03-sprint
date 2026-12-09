@@ -13,6 +13,7 @@
 - **I**: I/O optimized (NoSQL, databases)
 
 ## EC2 Pricing
+
 | Model | Discount | Use Case |
 |-------|----------|----------|
 | On-Demand | 0% | Short, unpredictable |
@@ -40,6 +41,7 @@
 - **Health Checks**: EC2 (default) or ELB (better)
 
 ## Load Balancers
+
 | Type | Layer | Use Case | Features |
 |------|-------|----------|----------|
 | ALB | 7 (HTTP/HTTPS) | Web apps | Path/host routing, WebSocket |

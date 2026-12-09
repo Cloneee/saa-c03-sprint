@@ -21,6 +21,7 @@ DETECTION? → GuardDuty, Macie, Detective
 ## 📊 Quick Reference Tables
 
 ### Encryption Services Matrix
+
 | Service | Type | Use Case | Key Management |
 |---------|------|----------|----------------|
 | **KMS** | Encryption keys | Encrypt AWS resources | AWS managed or Customer |
@@ -30,6 +31,7 @@ DETECTION? → GuardDuty, Macie, Detective
 | **ACM** | SSL/TLS certs | HTTPS/TLS | AWS managed, auto-renew |
 
 ### Security Monitoring Services
+
 | Service | What It Does | Detects | Cost Model |
 |---------|--------------|---------|------------|
 | **GuardDuty** | Threat detection | Malicious activity, anomalies | Events analyzed |
@@ -82,6 +84,7 @@ ENCRYPTION IN TRANSIT
 ```
 
 ### 3. WAF, Shield, Firewall Manager
+
 | Service | Layer | Purpose | Use Case |
 |---------|-------|---------|----------|
 | **WAF** | Layer 7 | Web app firewall | SQL injection, XSS protection |
@@ -97,6 +100,7 @@ ENCRYPTION IN TRANSIT
 - Rate limiting
 
 ### 4. AWS Config vs CloudTrail
+
 | Feature | CloudTrail | Config |
 |---------|------------|--------|
 | **Purpose** | Who did what | Resource compliance |
@@ -172,6 +176,7 @@ WHY:
 ```
 
 ### Secrets Manager vs Parameter Store
+
 | Feature | Secrets Manager | Parameter Store |
 |---------|----------------|-----------------|
 | **Rotation** | ✅ Automatic (RDS, etc.) | ❌ Manual |

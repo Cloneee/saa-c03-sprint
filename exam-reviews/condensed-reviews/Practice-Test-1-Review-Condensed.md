@@ -3,6 +3,7 @@
 **Date:** Feb 22, 2026 | **Score:** 34/65 (52%) ❌ FAILED | **Pass:** 72% | **Gap:** Need 13 more
 
 ## Domain Scores
+
 | Domain | Score | Status |
 |--------|-------|--------|
 | Resilient Architectures | 8/19 (42%) | ❌ CRITICAL |

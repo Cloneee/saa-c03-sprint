@@ -22,6 +22,7 @@ DOCUMENT? → DocumentDB (MongoDB compatible)
 ## 📊 Quick Reference Tables
 
 ### RDS Database Engines
+
 | Engine | Type | Max Storage | Use Case |
 |--------|------|-------------|----------|
 | **MySQL** | Open source | 64 TiB | Web apps, general |
@@ -32,6 +33,7 @@ DOCUMENT? → DocumentDB (MongoDB compatible)
 | **Aurora** | AWS proprietary | 128 TiB | High performance |
 
 ### RDS vs Aurora vs DynamoDB
+
 | Feature | RDS | Aurora | DynamoDB |
 |---------|-----|--------|----------|
 | **Type** | SQL | SQL | NoSQL |
@@ -85,6 +87,7 @@ AURORA SERVERLESS
 ```
 
 ### 3. DynamoDB Key Concepts
+
 | Concept | Description | Exam Tip |
 |---------|-------------|----------|
 | **Partition Key** | Primary key (hash) | Unique identifier |
@@ -99,6 +102,7 @@ AURORA SERVERLESS
 - **On-Demand**: Pay per request (unpredictable traffic)
 
 ### 4. ElastiCache Quick Comparison
+
 | Feature | Redis | Memcached |
 |---------|-------|-----------|
 | **Data Types** | Complex (lists, sets) | Simple (strings) |
@@ -304,6 +308,7 @@ ENCRYPTION IN TRANSIT
 ```
 
 ### Database Migration Options
+
 | Source | Target | Tool |
 |--------|--------|------|
 | On-prem DB | RDS | DMS (Database Migration Service) |

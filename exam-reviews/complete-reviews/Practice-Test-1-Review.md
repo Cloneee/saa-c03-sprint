@@ -8175,6 +8175,7 @@ Actual Exam:      80%+ ✅ (PASS)
 ```
 
 ### Domain Score Goals
+
 | Domain | Current | Week 2 | Week 3 | Final |
 |--------|---------|--------|--------|-------|
 | Resilient | 42% | 55% | 70% | 80% |

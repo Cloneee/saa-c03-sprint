@@ -130,6 +130,7 @@
 - **Use case**: Existing Kafka workloads, need full Kafka features
 
 ### MSK vs Kinesis
+
 | Feature | MSK | Kinesis |
 |---------|-----|---------|
 | Management | More control | Fully managed |

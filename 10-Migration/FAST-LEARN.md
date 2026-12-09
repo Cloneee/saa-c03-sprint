@@ -18,6 +18,7 @@ APPLICATIONS? → Application Migration Service (MGN)
 ## 📊 Quick Reference Tables
 
 ### Snow Family (Physical Data Transfer)
+
 | Device | Capacity | Use Case | Transfer Speed |
 |--------|----------|----------|----------------|
 | **Snowcone** | 8 TB | Edge computing, small transfers | Portable (fits in backpack) |
@@ -28,6 +29,7 @@ APPLICATIONS? → Application Migration Service (MGN)
 **Decision**: Internet < 1 week → Direct transfer, Otherwise → Snow device
 
 ### Migration Services Matrix
+
 | Service | What It Migrates | Direction | Use Case |
 |---------|------------------|-----------|----------|
 | **DMS** | Databases | Any ↔ AWS | Homogeneous/heterogeneous DB |
@@ -96,6 +98,7 @@ SNOWMOBILE (Massive)
 - Same with Snowball = ~1 week (including shipping)
 
 ### 3. AWS Storage Gateway Types
+
 | Type | Interface | Use Case | Local Cache |
 |------|-----------|----------|-------------|
 | **File Gateway** | NFS/SMB | File storage in S3 | Yes |

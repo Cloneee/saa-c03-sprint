@@ -20,6 +20,7 @@ APP WORKFLOW? → SWF (legacy, use Step Functions)
 ## 📊 Quick Reference Tables
 
 ### SQS vs SNS vs EventBridge
+
 | Feature | SQS | SNS | EventBridge |
 |---------|-----|-----|-------------|
 | **Type** | Queue (pull) | Pub/Sub (push) | Event bus |
@@ -30,6 +31,7 @@ APP WORKFLOW? → SWF (legacy, use Step Functions)
 | **Max Size** | 256 KB | 256 KB | 256 KB |
 
 ### SQS Queue Types
+
 | Feature | Standard | FIFO |
 |---------|----------|------|
 | **Order** | Best-effort | Guaranteed |
@@ -108,6 +110,7 @@ BENEFITS:
 ```
 
 ### 4. Kinesis Family
+
 | Service | Purpose | Use Case | Data Retention |
 |---------|---------|----------|----------------|
 | **Data Streams** | Real-time streaming | Process streaming data | 1-365 days |

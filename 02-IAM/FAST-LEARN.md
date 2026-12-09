@@ -22,6 +22,7 @@ People   Collections   Permissions   Services
 ## 📊 Quick Reference Tables
 
 ### IAM Components at a Glance
+
 | Component | Who/What | Credentials | Best For |
 |-----------|----------|-------------|----------|
 | **Users** | People/Apps | Long-term | Individual access |
@@ -30,6 +31,7 @@ People   Collections   Permissions   Services
 | **Policies** | JSON rules | None | Define permissions |
 
 ### Policy Types (MIIR)
+
 | Type | Scope | Use Case |
 |------|-------|----------|
 | **M**anaged - AWS | Pre-built by AWS | Common permissions |
@@ -113,6 +115,7 @@ Account A                    Account B
 - **IAM** = Global service (not regional)
 
 ### MFA Options (VHAS)
+
 | Type | Example | Use Case |
 |------|---------|----------|
 | **V**irtual | Google Authenticator | Most common |

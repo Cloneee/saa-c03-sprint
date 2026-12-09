@@ -578,6 +578,7 @@ Is there an explicit Allow in SCP? → YES → Check IAM Policy
 - Require tags on resources
 
 **Control Tower vs Organizations:**
+
 | Feature | Organizations | Control Tower |
 |---------|---------------|---------------|
 | Setup Complexity | Manual | Automated |

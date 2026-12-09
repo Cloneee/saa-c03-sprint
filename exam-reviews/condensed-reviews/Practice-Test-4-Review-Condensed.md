@@ -3,6 +3,7 @@
 **Date:** Mar 1, 2026 | **Score:** 49/65 (75%) ⚠️ BORDERLINE | **Time:** 99 min
 
 ## Domain Scores
+
 | Domain | Score | Status |
 |--------|-------|--------|
 | Secure Architectures | 11/13 (85%) | ✅ Strong |

@@ -7,6 +7,7 @@
 ## 🎯 By AWS Service
 
 ### Compute
+
 | Service | Test | Question | Topic | Difficulty |
 |---------|------|----------|-------|------------|
 | **ECS Task Definitions** | Test 1 | Q2 | Container configuration, JSON blueprints | ⭐⭐ |
@@ -15,6 +16,7 @@
 | **Auto Scaling (Aggregation)** | Test 5 | Q2 | aggregation_dimensions, ASG metrics | ⭐⭐⭐ |
 
 ### Storage
+
 | Service | Test | Question | Topic | Difficulty |
 |---------|------|----------|-------|------------|
 | **S3 Glacier Restoration** | Test 3 | Q4 | Storage class migration, restore workflow | ⭐⭐⭐ |
@@ -23,6 +25,7 @@
 | **Redshift Snapshots** | Test 4 | Q13 | Manual vs automated, cost optimization | ⭐⭐ |
 
 ### Networking
+
 | Service | Test | Question | Topic | Difficulty |
 |---------|------|----------|-------|------------|
 | **Route 53 Failover** | Test 1 | Q8 | Evaluate Target Health, primary/secondary | ⭐⭐⭐ |
@@ -30,12 +33,14 @@
 | **CloudFront + ACM** | Test 2 | All | us-east-1 requirement, certificate setup | ⭐⭐⭐ CRITICAL |
 
 ### Security
+
 | Service | Test | Question | Topic | Difficulty |
 |---------|------|----------|-------|------------|
 | **Cross-Account SQS** | Test 1 | Q31 | Queue policies vs IAM roles | ⭐⭐ |
 | **CloudFront ACM** | Test 2 | Critical | Certificate region requirement | ⭐⭐⭐ |
 
 ### Management
+
 | Service | Test | Question | Topic | Difficulty |
 |---------|------|----------|-------|------------|
 | **CloudFormation Cross-Stack** | Test 1 | Q25, Q41 | Outputs + Export, Fn::ImportValue | ⭐⭐⭐ |
@@ -46,6 +51,7 @@
 ## 📊 By Topic Category
 
 ### 🏗️ Architecture Patterns
+
 | Pattern | Location | Key Concepts | Visual Aids |
 |---------|----------|--------------|-------------|
 | **Multi-Region Failover** | Test 1, Q8 | Route 53, primary/secondary, health checks | ✅ Architecture diagram |
@@ -54,6 +60,7 @@
 | **Cross-Account Access** | Test 1, Q31 | Resource policies, IAM roles | ✅ Comparison diagram |
 
 ### 💰 Cost Optimization
+
 | Topic | Location | Key Concepts | Savings Example |
 |-------|----------|--------------|-----------------|
 | **Redshift Snapshots** | Test 4, Q13 | Manual deletion, retention policies | $552/month |
@@ -62,6 +69,7 @@
 | **CloudWatch Metrics** | Test 4, Q7 | Detailed monitoring cost | $0.10/instance/month |
 
 ### 🔧 Configuration & Setup
+
 | Topic | Location | Complexity | Time to Implement |
 |-------|----------|------------|-------------------|
 | **CloudWatch Agent** | Test 4, Q7 & Test 5, Q2 | Medium | 30 minutes |
@@ -70,6 +78,7 @@
 | **Cross-Stack CFN** | Test 1, Q25/Q41 | High | 60 minutes |
 
 ### ⚡ Performance
+
 | Topic | Location | Key Concepts | Performance Gain |
 |-------|----------|--------------|------------------|
 | **Transit Gateway ECMP** | Test 1, Q13 | Multi-path VPN | 1.25 Gbps → 5 Gbps (4x) |
@@ -81,12 +90,14 @@
 ## 🎓 By Difficulty Level
 
 ### ⭐ Easy (Foundational)
+
 | Topic | Test | What Makes It Easy |
 |-------|------|-------------------|
 | S3 Storage Classes | Test 3, Q7 | Clear decision tree, obvious keywords |
 | Cross-Account SQS | Test 1, Q31 | Simple policy vs complex role |
 
 ### ⭐⭐ Medium (Intermediate)
+
 | Topic | Test | Why Medium Difficulty |
 |-------|------|---------------------|
 | ECS Task Definitions | Test 1, Q2 | Multiple components to understand |
@@ -95,6 +106,7 @@
 | Route 53 Failover | Test 1, Q8 | Multiple configuration options |
 
 ### ⭐⭐⭐ Hard (Advanced)
+
 | Topic | Test | Why It's Challenging |
 |-------|------|---------------------|
 | **CloudFront ACM (us-east-1)** | Test 2 | Counter-intuitive, easy to forget |
@@ -109,6 +121,7 @@
 ## 🔍 By Common Mistake Pattern
 
 ### "I thought it was automatic..."
+
 | Topic | Test | The Trap | Reality |
 |-------|------|----------|---------|
 | S3 Glacier Migration | Test 3, Q4 | Bucket default class affects existing objects | Must restore → copy → delete |
@@ -116,6 +129,7 @@
 | Redshift Snapshot Cleanup | Test 4, Q13 | Snapshots auto-delete | Manual snapshots retained forever |
 
 ### "I confused two similar things..."
+
 | Topic | Test | Confused With | Key Difference |
 |-------|------|---------------|----------------|
 | VPC Endpoints | Test 1, Q15 | Gateway vs Interface | Gateway = S3/DynamoDB only |
@@ -123,12 +137,14 @@
 | CloudFormation | Test 1, Q25/Q41 | Parameters vs Outputs | Parameters = input, Outputs = export |
 
 ### "I picked the complex solution..."
+
 | Topic | Test | Your Choice | Simpler Answer |
 |-------|------|-------------|----------------|
 | Cross-Account SQS | Test 1, Q31 | IAM role with AssumeRole | Queue policy (1 step) |
 | Route 53 Health Checks | Test 1, Q8 | Separate health checks | Evaluate Target Health (FREE) |
 
 ### "I didn't know the rule..."
+
 | Topic | Test | The Critical Rule | How to Remember |
 |-------|------|-------------------|-----------------|
 | CloudFront ACM | Test 2 | MUST be us-east-1 | "CF-E1 = CloudFront needs East-1" |
@@ -276,6 +292,7 @@
 ## 🔥 High-Frequency Exam Topics
 
 ### Appeared in 3+ Tests
+
 | Topic | Tests | Total Questions | Master Priority |
 |-------|-------|-----------------|-----------------|
 | **Auto Scaling** | 1, 4, 5 | 5+ | ⭐⭐⭐ |
@@ -283,6 +300,7 @@
 | **S3 Storage/Glacier** | 3, 4 | 4+ | ⭐⭐⭐ |
 
 ### Appeared in 2 Tests
+
 | Topic | Tests | Total Questions | Study Priority |
 |-------|-------|-----------------|----------------|
 | **ECS** | 1, 5 | 3+ | ⭐⭐ |
@@ -290,6 +308,7 @@
 | **CloudFormation** | 1, 2 | 2+ | ⭐⭐ |
 
 ### Critical Single-Appearance Topics
+
 | Topic | Test | Why Critical |
 |-------|------|--------------|
 | **CloudFront ACM (us-east-1)** | 2 | Easy to forget, guaranteed to appear |

@@ -1,6 +1,7 @@
 # 04: Storage Services - Ultra Fast Learning 🚀
 
 ## S3 Storage Classes
+
 | Class | Use Case | Retrieval | Min Storage | Availability |
 |-------|----------|-----------|-------------|--------------|
 | Standard | Frequent access | Instant | None | 99.99% |
@@ -48,6 +49,7 @@
 ## EBS (Elastic Block Store)
 
 ### EBS Volume Types
+
 | Type | IOPS | Throughput | Use Case |
 |------|------|------------|----------|
 | gp3 | 16K | 1000 MB/s | General, cost-effective |

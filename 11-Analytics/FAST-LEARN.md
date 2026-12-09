@@ -21,6 +21,7 @@ QUICK VIZ? → QuickSight (BI dashboards)
 ## 📊 Quick Reference Tables
 
 ### Analytics Services Matrix
+
 | Service | Type | Use Case | Query Language | Serverless |
 |---------|------|----------|----------------|------------|
 | **Athena** | Interactive query | Ad-hoc SQL on S3 | SQL | ✅ |
@@ -31,6 +32,7 @@ QUICK VIZ? → QuickSight (BI dashboards)
 | **QuickSight** | BI tool | Dashboards, visualizations | N/A | ✅ |
 
 ### Redshift vs Athena vs RDS
+
 | Feature | Redshift | Athena | RDS |
 |---------|----------|--------|-----|
 | **Purpose** | Data warehouse (OLAP) | Query S3 | Transactional (OLTP) |
@@ -267,6 +269,7 @@ PERFORMANCE:
 ```
 
 ### Redshift Distribution Styles
+
 | Style | When to Use | Example |
 |-------|-------------|---------|
 | **EVEN** | No clear join patterns | Fact table (default) |
@@ -363,6 +366,7 @@ NOT A REPLACEMENT FOR:
 ```
 
 ### Data Formats Comparison
+
 | Format | Type | Compression | Splittable | Athena Performance |
 |--------|------|-------------|------------|-------------------|
 | **CSV** | Row | Fair | Yes | Slow, expensive |

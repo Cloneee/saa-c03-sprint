@@ -10,6 +10,7 @@
 - **Max message size**: 256 KB
 
 ### Queue Types
+
 | Feature | Standard | FIFO |
 |---------|----------|------|
 | Throughput | Unlimited | 300 msg/s (3K with batch) |
@@ -130,6 +131,7 @@ Application → SNS Topic → [SQS Queue 1, SQS Queue 2, Lambda]
 - **Output**: S3, Redshift, OpenSearch, Streams
 
 ### Kinesis vs SQS
+
 | Feature | Kinesis | SQS |
 |---------|---------|-----|
 | Use case | Real-time streaming | Message queue |

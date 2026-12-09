@@ -19,6 +19,7 @@ NEED LOAD BALANCE? → ALB/NLB/GWLB
 ## 📊 Quick Reference Tables
 
 ### EC2 Instance Types (CRAM-FACTS-PIG)
+
 | Family | Name | Use Case | Example |
 |--------|------|----------|---------|
 | **C** | Compute | CPU-intensive | Batch processing, gaming |
@@ -31,6 +32,7 @@ NEED LOAD BALANCE? → ALB/NLB/GWLB
 **Format**: `t3.medium` = Family(t) + Generation(3) + Size(medium)
 
 ### EC2 Pricing Models (OSRSD)
+
 | Model | Discount | Commitment | Use Case | Interruption |
 |-------|----------|------------|----------|--------------|
 | **O**n-Demand | 0% | None | Short-term, unpredictable | No |
@@ -42,6 +44,7 @@ NEED LOAD BALANCE? → ALB/NLB/GWLB
 ## 🔥 Exam Hot Topics
 
 ### 1. Load Balancer Selection (Critical!)
+
 | Type | Layer | Protocol | Use Case | Key Features |
 |------|-------|----------|----------|--------------|
 | **ALB** | 7 | HTTP/HTTPS | Microservices, containers | Path/host routing, Lambda targets |
@@ -70,6 +73,7 @@ NEED LOAD BALANCE? → ALB/NLB/GWLB
 **Exam Tip**: Target Tracking = Set it and forget it (easiest)
 
 ### 3. Placement Groups
+
 | Type | Placement | AZ | Use Case | Max Performance |
 |------|-----------|-----|----------|-----------------|
 | **Cluster** | Same rack | Single | HPC, low latency | 10 Gbps |
@@ -140,6 +144,7 @@ METADATA (Instance info)
 - **Health Check**: EC2 status or ELB health
 
 ### Load Balancer Features Matrix
+
 | Feature | ALB | NLB | GWLB |
 |---------|-----|-----|------|
 | Path routing | ✅ | ❌ | ❌ |
@@ -162,6 +167,7 @@ METADATA (Instance info)
 3. **SageMaker**: ML workloads only
 
 ### Container Services Quick Pick
+
 | Service | Management | Use Case |
 |---------|------------|----------|
 | **ECS** | AWS-native | AWS-only containers |
@@ -247,6 +253,7 @@ EBS (Persistent)
 ```
 
 ### EBS Volume Types Quick Reference
+
 | Type | IOPS | Throughput | Use Case |
 |------|------|------------|----------|
 | gp3/gp2 | 16,000 | 1,000 MB/s | General purpose (boot) |

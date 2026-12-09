@@ -13,6 +13,7 @@
 - **Storage Auto Scaling**: Auto-increase when low
 
 ### Multi-AZ vs Read Replicas
+
 | Feature | Multi-AZ | Read Replica |
 |---------|----------|--------------|
 | Purpose | High availability | Read scaling |
@@ -96,6 +97,7 @@
 - **TTL**: Add expiration to cache items
 
 ### Redis vs Memcached
+
 | Feature | Redis | Memcached |
 |---------|-------|-----------|
 | Persistence | ✅ | ❌ |

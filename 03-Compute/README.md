@@ -29,6 +29,7 @@ AWS compute services for SAA-C03 exam: EC2, Lambda, containers, Auto Scaling, an
 - **I/D/H** - Storage Optimized
 
 ### Pricing Models
+
 | Model | Discount | Use Case |
 |-------|----------|----------|
 | On-Demand | None | Short-term, unpredictable |

@@ -299,6 +299,7 @@ Most commonly missed facts that appear repeatedly on exam
 ## 📊 COVERAGE METRICS
 
 ### Before Enhancements
+
 | Metric | Status |
 |--------|--------|
 | Edge Cases | 19 common traps |
@@ -311,6 +312,7 @@ Most commonly missed facts that appear repeatedly on exam
 | Expected Score | 85% |
 
 ### After Enhancements
+
 | Metric | Status |
 |--------|--------|
 | Edge Cases | **150+ comprehensive** |

@@ -74,6 +74,7 @@
 - Example rules: S3 bucket versioning, encrypted EBS, required tags
 
 ## CloudWatch vs CloudTrail vs Config
+
 | Service | What it monitors | Use case |
 |---------|------------------|----------|
 | CloudWatch | Performance metrics, logs | Performance, alarms |

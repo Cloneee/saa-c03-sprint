@@ -17,6 +17,7 @@ ARCHIVAL? → S3 Glacier (long-term backup)
 ## 📊 Quick Reference Tables
 
 ### S3 Storage Classes (Critical for Exam!)
+
 | Class | Retrieval | Availability | Min Duration | Use Case | Cost |
 |-------|-----------|--------------|--------------|----------|------|
 | **Standard** | Instant | 99.99% | None | Frequently accessed | $$$$ |
@@ -30,6 +31,7 @@ ARCHIVAL? → S3 Glacier (long-term backup)
 **Memory Aid**: "SISO-GGG" = Standard, Intelligent, Standard-IA, One Zone-IA, Glacier x3
 
 ### EBS Volume Types (GISP)
+
 | Type | Name | IOPS | Throughput | Use Case | Boot? |
 |------|------|------|------------|----------|-------|
 | **gp3** | General SSD | 16,000 | 1,000 MB/s | Most workloads | ✅ |
@@ -44,6 +46,7 @@ ARCHIVAL? → S3 Glacier (long-term backup)
 ## 🔥 Exam Hot Topics
 
 ### 1. S3 Features Quick Matrix
+
 | Feature | Purpose | Exam Scenario |
 |---------|---------|---------------|
 | **Versioning** | Keep all versions | Protect from deletion |
@@ -79,6 +82,7 @@ Client-Side Encryption
 **Memory Aid**: SSE-S3 = Simple, SSE-KMS = Key control, SSE-C = Customer keys, Client = Complete control
 
 ### 3. EBS vs EFS vs Instance Store
+
 | Feature | EBS | EFS | Instance Store |
 |---------|-----|-----|----------------|
 | **Type** | Block | File | Block |
@@ -196,6 +200,7 @@ SRR (Same-Region Replication)
 - Thousands of concurrent connections
 
 ### FSx Quick Comparison
+
 | Type | OS | Protocol | Use Case |
 |------|-----|----------|----------|
 | **FSx for Windows** | Windows | SMB | Windows apps, AD |

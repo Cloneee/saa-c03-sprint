@@ -18,6 +18,7 @@ FAST-LEARN materials are **condensed, high-impact study guides** designed to hel
 ## 📚 Complete Fast-Learn Curriculum
 
 ### Core Foundation (3-4 hours)
+
 | Module | Time | Exam Weight | Priority | Link                                                |
 |--------|------|-------------|----------|-----------------------------------------------------|
 | **01. AWS Fundamentals** | 30-45 min | ~10% | 🔥 CRITICAL | [FAST-LEARN.md](/01-AWS-Fundamentals/FAST-LEARN.md) |
@@ -25,6 +26,7 @@ FAST-LEARN materials are **condensed, high-impact study guides** designed to hel
 | **03. Compute Services** | 60-90 min | ~20-25% | 🔥 CRITICAL | [FAST-LEARN.md](/03-Compute/FAST-LEARN.md)           |
 
 ### Core Services (4-5 hours)
+
 | Module | Time | Exam Weight | Priority | Link |
 |--------|------|-------------|----------|------|
 | **04. Storage** | 60-75 min | ~15-20% | 🔥 CRITICAL | [FAST-LEARN.md](/04-Storage/FAST-LEARN.md) |
@@ -32,6 +34,7 @@ FAST-LEARN materials are **condensed, high-impact study guides** designed to hel
 | **06. Networking** | 75-90 min | ~20-25% | 🔥 CRITICAL | [FAST-LEARN.md](/06-Networking/FAST-LEARN.md) |
 
 ### Security & Integration (3-4 hours)
+
 | Module | Time | Exam Weight | Priority | Link |
 |--------|------|-------------|----------|------|
 | **07. Security** | 60-75 min | ~20-25% | 🔥 CRITICAL | [FAST-LEARN.md](/07-Security/FAST-LEARN.md) |
@@ -39,6 +42,7 @@ FAST-LEARN materials are **condensed, high-impact study guides** designed to hel
 | **09. Monitoring** | 45-60 min | ~10-15% | ⚡ HIGH | [FAST-LEARN.md](/09-Monitoring/FAST-LEARN.md) |
 
 ### Advanced Topics (3-4 hours)
+
 | Module | Time | Exam Weight | Priority | Link |
 |--------|------|-------------|----------|------|
 | **10. Migration** | 40-50 min | ~8-12% | ⭐ MEDIUM | [FAST-LEARN.md](/10-Migration/FAST-LEARN.md) |
@@ -47,6 +51,7 @@ FAST-LEARN materials are **condensed, high-impact study guides** designed to hel
 | **13. Cost Optimization** | 40-50 min | ~10-15% | ⚡ HIGH | [FAST-LEARN.md](/13-Cost-Optimization/FAST-LEARN.md) |
 
 ### Exam Preparation (30-45 min)
+
 | Module | Time | Purpose | Priority | Link |
 |--------|------|---------|----------|------|
 | **14. Practice & Exam Strategies** | 30-45 min | Final prep | 🔥 CRITICAL | [FAST-LEARN.md](/14-Practice/FAST-LEARN.md) |

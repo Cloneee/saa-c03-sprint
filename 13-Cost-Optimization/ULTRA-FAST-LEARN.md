@@ -41,6 +41,7 @@
 ## EC2 Cost Optimization
 
 ### Pricing Models
+
 | Model | Discount | Commitment | Use Case |
 |-------|----------|------------|----------|
 | On-Demand | 0% | None | Short, unpredictable |
@@ -226,6 +227,7 @@
 - **URL**: calculator.aws
 
 ### Support Plans
+
 | Plan | Cost | Use Case |
 |------|------|----------|
 | Basic | Free | Everyone |

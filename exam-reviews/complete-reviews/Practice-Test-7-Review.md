@@ -507,6 +507,7 @@ Savings Plans Comparison:
 ```
 
 **Decision Matrix:**
+
 | Scenario | Best Option | Discount |
 |----------|-------------|----------|
 | Same instance family, consistent | EC2 Instance Savings Plan | 72% |

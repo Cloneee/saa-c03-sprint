@@ -3,6 +3,7 @@
 **Date:** Mar 2, 2026 | **Score:** 49/65 (75%) ⚠️ BORDERLINE PASS | **Improvement:** +7 from Test 1
 
 ## Domain Scores
+
 | Domain | Score | Status |
 |--------|-------|--------|
 | Resilient Architectures | 13/15 (87%) | ✅ Strong |

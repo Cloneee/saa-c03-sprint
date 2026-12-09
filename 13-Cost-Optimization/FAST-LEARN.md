@@ -37,6 +37,7 @@ BEST-PRACTICE CHECKS?        → Trusted Advisor
 ## 📊 Quick Reference Tables
 
 ### EC2 Purchasing Options
+
 | Option | Discount | Commitment | Best For |
 |--------|----------|------------|----------|
 | **On-Demand** | None | None | Short-term, unpredictable, first-time apps |
@@ -48,6 +49,7 @@ BEST-PRACTICE CHECKS?        → Trusted Advisor
 | **Capacity Reservation** | None (On-Demand rate) | None | Guaranteed capacity in one AZ |
 
 ### Savings Plans vs Reserved Instances
+
 | Feature | Savings Plans | Reserved Instances |
 |---------|---------------|--------------------|
 | **Commit to** | $ per hour of usage | A specific instance configuration |
@@ -57,6 +59,7 @@ BEST-PRACTICE CHECKS?        → Trusted Advisor
 | **Max discount** | Up to 72% | Up to 72% |
 
 ### Cost Tools Compared
+
 | Tool | Purpose | Key Feature |
 |------|---------|-------------|
 | **Cost Explorer** | Visualize & analyze past spend | Graphs, forecast, RI/SP and right-sizing recommendations |
@@ -69,6 +72,7 @@ BEST-PRACTICE CHECKS?        → Trusted Advisor
 | **Consolidated Billing** | One bill for an Organization | Volume discounts, RI/SP sharing |
 
 ### S3 Storage Classes (Cheapest to Most Expensive, per README)
+
 | Storage Class | $/GB-month | Use Case |
 |---------------|-----------|----------|
 | **Glacier Deep Archive** | $0.00099 | Long-term archive, hours to retrieve |

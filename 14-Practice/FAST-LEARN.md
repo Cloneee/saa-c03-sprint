@@ -18,6 +18,7 @@ DELIVERY: Pearson VUE (testing center or online)
 **Time per Question**: ~2 minutes average
 
 ### Exam Domains & Weights
+
 | Domain | Weight | Questions (~) |
 |--------|--------|---------------|
 | **Design Secure Architectures** | 30% | 20 |

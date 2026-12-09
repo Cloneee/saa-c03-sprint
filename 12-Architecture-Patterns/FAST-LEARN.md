@@ -35,6 +35,7 @@ SECURITY?                → Defense in depth (WAF > SG/NACL > IAM > KMS)
 ## 📊 Quick Reference Tables
 
 ### Six Pillars of the Well-Architected Framework
+
 | Pillar | Core Idea | Key Services |
 |--------|-----------|--------------|
 | **Operational Excellence** | Run & monitor, improve continuously | CloudFormation, CDK, CloudWatch, CI/CD |
@@ -47,6 +48,7 @@ SECURITY?                → Defense in depth (WAF > SG/NACL > IAM > KMS)
 **Memory Aid**: "**O**ften **S**ecure **R**eliable **P**ipelines **C**ost **S**ustainably" (O-S-R-P-C-S)
 
 ### Compute / Database / Storage / Integration Choice
+
 | Need | Pick | Why |
 |------|------|-----|
 | Full OS control | **EC2** | Custom OS, licensing, special hardware |
@@ -66,6 +68,7 @@ SECURITY?                → Defense in depth (WAF > SG/NACL > IAM > KMS)
 | Streaming | **Kinesis / MSK** | Real-time data |
 
 ### SQS vs SNS vs EventBridge vs Kinesis
+
 | Service | Model | Consumers | Typical Use |
 |---------|-------|-----------|-------------|
 | **SQS** | Queue (pull) | One consumer group per message | Buffer / decouple, worker fleets |
@@ -371,6 +374,7 @@ DAX latency:                microseconds
 ```
 
 ### Pattern Cheat Sheet
+
 | Pattern | Core Services | Remember |
 |---------|---------------|----------|
 | 3-Tier | Route 53, ALB, EC2 ASG, RDS | Public ALB, private app + data |

@@ -18,6 +18,7 @@ AUTOMATION? → Systems Manager, EventBridge
 ## 📊 Quick Reference Tables
 
 ### CloudWatch vs CloudTrail vs Config
+
 | Question | Service | What It Captures |
 |----------|---------|------------------|
 | "How's my app performing?" | **CloudWatch** | Metrics, logs, alarms |
@@ -26,6 +27,7 @@ AUTOMATION? → Systems Manager, EventBridge
 | "Where's the bottleneck?" | **X-Ray** | Request traces |
 
 ### Monitoring Services Matrix
+
 | Service | Purpose | Data Type | Retention |
 |---------|---------|-----------|-----------|
 | **CloudWatch Metrics** | Performance monitoring | Numeric time-series | 15 months |
@@ -243,6 +245,7 @@ FEATURES:
 ```
 
 ### CloudTrail vs VPC Flow Logs
+
 | Feature | CloudTrail | VPC Flow Logs |
 |---------|------------|---------------|
 | **What** | API calls | Network traffic |

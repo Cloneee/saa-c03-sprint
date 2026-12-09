@@ -20,6 +20,7 @@ NACLs → Subnet-level firewall (stateless)
 ## 📊 Quick Reference Tables
 
 ### VPC Components Quick Matrix
+
 | Component | Level | State | Default | Allow/Deny |
 |-----------|-------|-------|---------|------------|
 | **Security Group** | Instance | Stateful | Deny all inbound | Allow only |
@@ -29,6 +30,7 @@ NACLs → Subnet-level firewall (stateless)
 | **NAT Gateway** | AZ | N/A | None | Outbound only |
 
 ### Security Group vs NACL (Critical!)
+
 | Feature | Security Group | NACL |
 |---------|----------------|------|
 | **Level** | Instance (ENI) | Subnet |
@@ -81,6 +83,7 @@ PRIVATE SUBNET
 **Key**: Route table determines public vs private!
 
 ### 3. VPC Connectivity Options
+
 | Option | Use Case | Bandwidth | Cost |
 |--------|----------|-----------|------|
 | **Internet Gateway** | Public internet access | Unlimited | Free |
@@ -92,6 +95,7 @@ PRIVATE SUBNET
 | **PrivateLink** | Private access to services | 10 Gbps | $$ |
 
 ### 4. Route 53 Routing Policies
+
 | Policy | Use Case | How It Works |
 |--------|----------|--------------|
 | **Simple** | Single resource | Returns one value |
@@ -191,6 +195,7 @@ SECURITY:
 ## 📝 Rapid-Fire Facts
 
 ### Subnet CIDR Size Guide
+
 | CIDR | Total IPs | Usable IPs | Common Use |
 |------|-----------|------------|------------|
 | /28 | 16 | 11 | Very small subnet |
@@ -202,6 +207,7 @@ SECURITY:
 | /16 | 65,536 | 65,531 | **Max VPC size** |
 
 ### NAT Instance vs NAT Gateway
+
 | Feature | NAT Gateway | NAT Instance |
 |---------|-------------|--------------|
 | **Managed** | AWS | You |
@@ -299,6 +305,7 @@ GATEWAY ENDPOINT
 ---
 
 ### Global Accelerator vs CloudFront
+
 | Feature | CloudFront | Global Accelerator |
 |---------|------------|-------------------|
 | **Purpose** | Cache content | Route to optimal endpoint |

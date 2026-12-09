@@ -37,6 +37,7 @@
 - **$0.40/secret/month + $0.05/10K API calls**
 
 ### Secrets Manager vs Parameter Store
+
 | Feature | Secrets Manager | Parameter Store |
 |---------|-----------------|-----------------|
 | Auto-rotation | ✅ | ❌ |
@@ -123,6 +124,7 @@
 - **Insights**: Detect unusual activity
 
 ### CloudTrail vs CloudWatch vs Config
+
 | Service | Purpose |
 |---------|---------|
 | CloudTrail | WHO did WHAT (API calls) |
