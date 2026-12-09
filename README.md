@@ -210,16 +210,9 @@ The **[exam-reviews/](exam-reviews/)** folder contains detailed analyses of seve
 
 | Test | Date | Score | Status | Review |
 |------|------|-------|--------|--------|
-| Practice Test 1 | Mar 2026 | 34/65 (52.31%) | ❌ Fail | [View](exam-reviews/complete-reviews/Practice-Test-1-Review.md) |
-| Practice Test 2 | Mar 2026 | 49/65 (75.38%) | ⚠️ Borderline | [View](exam-reviews/complete-reviews/Practice-Test-2-Review.md) |
-| Practice Test 3 | Mar 2026 | 52/65 (80.00%) | ✅ Pass | [View](exam-reviews/complete-reviews/Practice-Test-3-Review.md) |
-| Practice Test 4 | Mar 2026 | 49/65 (75.38%) | ⚠️ Borderline | [View](exam-reviews/complete-reviews/Practice-Test-4-Review.md) |
-| Practice Test 5 | Mar 2026 | 42/65 (64.62%) | ❌ Fail | [View](exam-reviews/complete-reviews/Practice-Test-5-Review.md) |
-| Practice Test 6 | Mar 5, 2026 | 52/65 (80.00%) | ✅ Pass | [View](exam-reviews/complete-reviews/Practice-Test-6-Review.md) |
-| Practice Test 7 | Mar 6, 2026 | 48/65 (73.85%) | ⚠️ Borderline | [View](exam-reviews/complete-reviews/Practice-Test-7-Review.md) |
+| — | — | — | — | — |
 
-**Average Score:** 71.22% | **Target:** 85%+ for exam confidence
-**Performance Trend:** 📈 Overall improvement from 52% → 80% (Tests 1–6), with a slight dip in Test 7
+**Average Score:** — | **Target:** 85%+ for exam confidence
 
 ### 📋 What Each Review Contains
 
