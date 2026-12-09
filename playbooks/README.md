@@ -1,6 +1,6 @@
 # 🎮 Interactive Playbooks
 
-Self-contained HTML playbooks, one per topic. Open them on the [study site](https://chathurangavkd.github.io/AWS-Certified-Solutions-Architect-Associate-SAA-C03/playbooks/) or locally in any browser (no build step, no dependencies besides Google Fonts).
+Self-contained HTML playbooks, one per topic. Open them on the [study site](https://cloneee.github.io/saa-c03-sprint/playbooks/) or locally in any browser (no build step, no dependencies besides Google Fonts).
 
 Each playbook has:
 
