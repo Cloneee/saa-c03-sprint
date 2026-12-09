@@ -1,7 +1,7 @@
 /* ===========================================================================
- * SAA-C03 Interactive Test Engine  —  30-day-sprint/templates/test-engine.js
+ * SAA-C03 Interactive Test Engine  —  45-day-sprint/templates/test-engine.js
  * ---------------------------------------------------------------------------
- * Shared engine for every test in 30-day-sprint/. Do NOT edit per test.
+ * Shared engine for every test in 45-day-sprint/. Do NOT edit per test.
  *
  * A test page supplies two globals before loading this file:
  *

@@ -269,7 +269,7 @@ try {
   }
 
   Write-Host "`n$(Ansi '38;5;78m')$(Ansi '1m')$dayLabel complete.$(Ansi '0m')"
-  Write-Host "$(Ansi '38;5;244m')Log your score in 30-day-sprint\README.md, then stop.$(Ansi '0m')`n"
+  Write-Host "$(Ansi '38;5;244m')Log your score in 45-day-sprint\README.md, then stop.$(Ansi '0m')`n"
 }
 finally {
   Set-Cursor $true

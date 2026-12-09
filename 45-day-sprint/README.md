@@ -7,11 +7,10 @@ One markdown doc per day (strictly 30 minutes), one interactive HTML test per da
 > ~149,000 words (≈19 h of first-pass technical reading) plus 298 practice questions
 > (≈10 h with explanations). Thirty days buys exactly one pass and nothing else — and
 > passing comes from the second and third pass. 45 days keeps the same daily commitment
-> and adds 11 second-pass days plus 9 mock-review days. The folder name is historical;
-> the plan is 45 days.
+> and adds 11 second-pass days plus 9 mock-review days.
 
 ```
-30-day-sprint/
+45-day-sprint/
 ├── README.md              ← you are here
 ├── day-01.md              ← the study doc
 ├── day-01-test.html       ← the test (double-click to open)
