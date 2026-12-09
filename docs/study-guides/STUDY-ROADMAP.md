@@ -1,5 +1,9 @@
 # 🎓 AWS Solutions Architect Certification - Study Roadmap
 
+> **Active plan:** this repo is studied with the [45-Day Sprint](../../30-day-sprint/README.md)
+> (30 min/day, score-driven second pass, timed mocks). The 8-week plan below is kept for
+> reference only; follow the sprint calendar instead of running both.
+
 ## 📚 Complete Document Series Overview
 
 Congratulations! You now have access to a comprehensive study guide covering all exam domains for the **AWS Certified Solutions Architect - Associate (SAA-C03)** certification.

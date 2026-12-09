@@ -23,7 +23,7 @@
 4. Một EC2 instance cần đọc dữ liệu từ S3. Vì sao instance role là đáp án đúng và access key là đáp án sai?
 5. Pillar nào của Well-Architected phụ trách "recover from failure"?
 
-Chỉ làm bài test (`templates/day-01-test.html`) **sau khi** đã học xong tài liệu này.
+Chỉ làm bài test (`day-01-test.html`) **sau khi** đã học xong tài liệu này.
 
 ---
 

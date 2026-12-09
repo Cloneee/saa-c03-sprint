@@ -23,7 +23,7 @@ By minute 30 you should be able to answer these without looking:
 4. An EC2 instance needs to read from S3. Why is an instance role the correct answer and an access key the wrong one?
 5. Which Well-Architected pillar owns "recover from failure"?
 
-Take the test (`templates/day-01-test.html`) only **after** finishing this doc.
+Take the test (`day-01-test.html`) only **after** finishing this doc.
 
 ---
 
