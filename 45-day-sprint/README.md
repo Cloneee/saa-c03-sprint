@@ -1,96 +1,63 @@
 # 45-Day Sprint — 30 minutes a day
 
-A self-contained study track that sits alongside the deep-dive modules in this repo.
-One markdown doc per day (strictly 30 minutes), one interactive HTML test per day (15 minutes).
+A calendar over the material already in this repo. Every day points at an existing module,
+playbook, and simulator set; nothing here replaces them.
 
-> **Why 45 and not 30?** 30 days × 30 min = 15 h of study. This repo's module notes are
-> ~149,000 words (≈19 h of first-pass technical reading) plus 298 practice questions
-> (≈10 h with explanations). Thirty days buys exactly one pass and nothing else — and
-> passing comes from the second and third pass. 45 days keeps the same daily commitment
-> and adds 11 second-pass days plus 9 mock-review days.
-
-```
-45-day-sprint/
-├── README.md              ← you are here
-├── day-01.md              ← the study doc
-├── day-01-test.html       ← the test (double-click to open)
-└── templates/
-    ├── test-template.html ← copy this to create a new test
-    ├── test-engine.js     ← shared engine; do not edit per test
-    └── test-styles.css    ← shared styling
-```
+> **Why 45 and not 30?** The module notes are ~149,000 words (≈19 h of first-pass reading) plus
+> 298 practice questions (≈10 h with explanations). Thirty 30-minute days buy exactly one pass,
+> and passing comes from the second and third. 45 days keeps the same daily commitment and adds
+> 11 second-pass days plus 9 mock and review days.
 
 ## The daily protocol
 
 | Phase | Time | What |
 |---|---|---|
-| Read | 30 min | `day-NN.md`, timer running. Skipped items go in the Parking Lot, not into a web search. |
-| Recall | in-doc | Block D cue questions, answered out loud before you open the test. |
-| Test | 15 min | `day-NN-test.html`. No notes. Submit, then read every explanation, including the ones you got right. |
-| Patch | 5 min | For each miss, go back to the one line in the doc that would have prevented it. |
+| Read | 30 min | The day's **Read** column. Unknowns go on a scratch list, not into a web search. |
+| Drill | 15 min | The day's **Drill** column: the playbook quiz, then [Simulator](../simulator/index.html) → that module. Read every explanation, including the ones you got right. |
+| Patch | 5 min | For each miss, find the one line in the reading that would have prevented it. |
 
-~50 minutes, of which the study doc is the 30 you committed to.
+`study-timer.ps1 -Day <n> -OpenTest` runs the three phases and opens the simulator when reading ends.
 
-Score below the 72% pass mark? Press **Retry missed** the next morning before starting the new day. That spaced repeat is the part that makes the sprint stick.
+Below the 72% pass mark on a drill? Re-run that module's misses in the simulator the next morning before starting the new day.
 
-### Calibrated for a builder
+**Three things the calendar cannot do for you**
 
-You've built real things on AWS, so these docs are written **trade-off first**: minimal concept
-scaffolding, heavy on the comparisons the exam actually tests and the distractors that look
-right to practitioners. Where a day's Block A covers something you already operate daily,
-skim it in 3 minutes and spend the surplus on Block C. The exam punishes *"I know how this
-works"* far less than *"I didn't notice the constraint in sentence three."*
-
----
-
-## The three things this calendar cannot do for you
-
-**1. Exam stamina.** The real exam is **65 questions in 130 minutes**. No 30-minute day
-prepares you for hour two, which is where most well-prepared people lose their margin.
-You need **three long sittings** — put them on the weekends of weeks 5, 6, and 7 (marked
-below as 🕐 blocks, ~2.5 h each: 130-min mock, then review). These are not optional.
-
-**2. Hands-on gaps in services you've never touched.** Your experience is an asset for
-EC2/VPC/IAM-shaped questions and a blind spot wherever you've never deployed. Flag those
-services in the tracker and give them the second-pass days.
-
-**3. Reading the question.** Most misses at your level are constraint misses, not knowledge
-misses — *"most cost-effective"* vs. *"lowest operational overhead"*, *"RTO under 1 minute"*
-vs. *"RPO near zero"*. Day 22 is dedicated to this, and every test explanation names the
-constraint the distractors violate.
+1. **Stamina.** The real exam is 65 questions in 130 minutes. Do the three 🕐 long blocks in Phase 3.
+2. **Services you've never deployed.** Your hands-on experience covers EC2/VPC/IAM-shaped questions; give the gaps your Phase 2 days.
+3. **Reading the question.** Most misses at this level are constraint misses (*most cost-effective* vs. *lowest operational overhead*, *RTO* vs. *RPO*), not knowledge misses. Day 22 is for this.
 
 ---
 
 ## Phase 1 · Days 1–22 — Content pass
 
-| Day | Topic | Module | Domain |
-|---|---|---|---|
-| **01** | Fundamentals + IAM core — failure domains, shared responsibility, SCP vs. policy vs. boundary | [01](../01-AWS-Fundamentals/) [02](../02-IAM/) | D1 |
-| 02 | EC2 instance families, pricing models (On-Demand / RI / Savings Plans / Spot), placement groups | [03](../03-Compute/) | D4 |
-| 03 | Auto Scaling, ELB types and target groups, Lambda, ECS vs. EKS vs. Fargate | [03](../03-Compute/) | D2 D3 |
-| 04 | S3 core — consistency, durability, versioning, storage classes and their minimum durations | [04](../04-Storage/) | D4 |
-| 05 | S3 advanced — lifecycle, replication, Object Lock, encryption options, presigned URLs, Transfer Acceleration | [04](../04-Storage/) | D1 D4 |
-| 06 | Block and file — EBS volume types and IOPS, snapshots, instance store, EFS, FSx family | [04](../04-Storage/) | D3 |
-| 07 | RDS and Aurora — Multi-AZ vs. read replicas vs. Aurora Global, backups, failover behaviour | [05](../05-Database/) | D2 |
-| 08 | DynamoDB (capacity modes, GSI/LSI, DAX, Streams), ElastiCache, purpose-built databases | [05](../05-Database/) | D3 |
-| 09 | VPC core — subnets, route tables, NAT, IGW, security groups vs. NACLs, VPC endpoints | [06](../06-Networking/) | D1 |
-| 10 | Hybrid — Direct Connect, Site-to-Site VPN, Transit Gateway, peering, resilience combinations | [06](../06-Networking/) | D2 |
-| 11 | Edge and DNS — Route 53 routing policies, CloudFront behaviours and OAC, Global Accelerator | [06](../06-Networking/) | D3 |
-| 12 | Data protection — KMS vs. CloudHSM, envelope encryption, key policies, Secrets Manager vs. Parameter Store, ACM | [07](../07-Security/) | D1 |
-| 13 | Threat and perimeter — WAF vs. Shield vs. GuardDuty vs. Inspector vs. Macie vs. Security Hub | [07](../07-Security/) | D1 |
-| 14 | Decoupling — SQS (standard vs. FIFO, DLQ, visibility timeout), SNS, EventBridge, Step Functions, API Gateway | [08](../08-Application-Integration/) | D2 |
-| 15 | Observability — CloudWatch metrics/logs/alarms, CloudTrail, Config, X-Ray, EventBridge-driven remediation | [09](../09-Monitoring/) | D2 |
-| 16 | Migration — the 7 Rs, MGN, DMS + SCT, DataSync vs. Transfer Family vs. Snow family, Storage Gateway | [10](../10-Migration/) | D2 |
-| 17 | Analytics — Kinesis family vs. MSK, Athena, Glue, EMR, Redshift, OpenSearch, QuickSight | [11](../11-Analytics/) | D3 |
-| 18 | DR — RTO/RPO, backup & restore vs. pilot light vs. warm standby vs. multi-site, cross-Region strategy | [12](../12-Architecture-Patterns/) | D2 |
-| 19 | Reference patterns — three-tier, event-driven, serverless, microservices, caching layers | [12](../12-Architecture-Patterns/) | D3 |
-| 20 | Cost levers — Compute Optimizer, right-sizing, storage tiering, data transfer costs (the hidden one) | [13](../13-Cost-Optimization/) | D4 |
-| 21 | Cost governance — Budgets, Cost Explorer, CUR, tagging strategy, Organizations billing features | [13](../13-Cost-Optimization/) | D4 |
-| 22 | **Question mechanics** — constraint keywords, distractor anatomy, elimination order, time budgeting | [14](../14-Practice/) | all |
+Read = the module's `FAST-LEARN.md` unless noted. Drill = playbook quiz + simulator module.
+
+| Day | Topic | Read | Drill | Domain |
+|---|---|---|---|---|
+| 01 | Fundamentals + IAM core — failure domains, shared responsibility, SCP vs. policy vs. boundary | [01 Fundamentals](../01-AWS-Fundamentals/FAST-LEARN.md) · [02 IAM](../02-IAM/FAST-LEARN.md) | [Fundamentals](../playbooks/fundamentals.html) · [IAM](../playbooks/iam.html) · Sim: AWS Fundamentals, IAM | D1 |
+| 02 | EC2 families, pricing models (On-Demand / RI / Savings Plans / Spot), placement groups | [03 Compute](../03-Compute/FAST-LEARN.md) | [EC2](../playbooks/ec2.html) · Sim: Compute | D4 |
+| 03 | Auto Scaling, ELB, Lambda, ECS vs. EKS vs. Fargate | [03 Compute](../03-Compute/FAST-LEARN.md) | [Serverless](../playbooks/serverless.html) · Sim: Compute | D2 D3 |
+| 04 | S3 core — durability, versioning, storage classes and minimum durations | [04 Storage](../04-Storage/FAST-LEARN.md) | [Storage](../playbooks/storage.html) · Sim: Storage | D4 |
+| 05 | S3 advanced — lifecycle, replication, Object Lock, encryption, presigned URLs, Transfer Acceleration | [04 Storage](../04-Storage/README.md) (S3 sections) | Sim: Storage | D1 D4 |
+| 06 | EBS volume types and IOPS, snapshots, instance store, EFS, FSx | [04 Storage](../04-Storage/FAST-LEARN.md) | Sim: Storage | D3 |
+| 07 | RDS and Aurora — Multi-AZ vs. read replicas vs. Aurora Global, backups, failover | [05 Database](../05-Database/FAST-LEARN.md) | [Database](../playbooks/database.html) · Sim: Database | D2 |
+| 08 | DynamoDB (capacity modes, GSI/LSI, DAX, Streams), ElastiCache, purpose-built DBs | [05 Database](../05-Database/README.md) (DynamoDB, caching) | Sim: Database | D3 |
+| 09 | VPC core — subnets, routing, NAT, IGW, SG vs. NACL, endpoints | [06 Networking](../06-Networking/FAST-LEARN.md) | [Networking](../playbooks/networking.html) · Sim: Networking | D1 |
+| 10 | Hybrid — Direct Connect, Site-to-Site VPN, Transit Gateway, peering | [06 Networking](../06-Networking/README.md) (hybrid) | Sim: Networking | D2 |
+| 11 | Edge and DNS — Route 53 policies, CloudFront and OAC, Global Accelerator | [06 Networking](../06-Networking/README.md) (Route 53, CloudFront) | Sim: Networking | D3 |
+| 12 | Data protection — KMS vs. CloudHSM, envelope encryption, Secrets Manager vs. Parameter Store, ACM | [07 Security](../07-Security/FAST-LEARN.md) | [Security](../playbooks/security.html) · Sim: Security | D1 |
+| 13 | WAF vs. Shield vs. GuardDuty vs. Inspector vs. Macie vs. Security Hub | [07 Security](../07-Security/README.md) (threat detection) | Sim: Security | D1 |
+| 14 | Decoupling — SQS, SNS, EventBridge, Step Functions, API Gateway | [08 App Integration](../08-Application-Integration/FAST-LEARN.md) | [Integration](../playbooks/integration.html) · Sim: Application Integration | D2 |
+| 15 | Observability — CloudWatch, CloudTrail, Config, X-Ray | [09 Monitoring](../09-Monitoring/FAST-LEARN.md) | [Monitoring](../playbooks/monitoring.html) · Sim: Monitoring | D2 |
+| 16 | Migration — 7 Rs, MGN, DMS + SCT, DataSync vs. Transfer Family vs. Snow, Storage Gateway | [10 Migration](../10-Migration/FAST-LEARN.md) | [Migration](../playbooks/migration.html) · Sim: Migration | D2 |
+| 17 | Analytics — Kinesis vs. MSK, Athena, Glue, EMR, Redshift, OpenSearch, QuickSight | [11 Analytics](../11-Analytics/FAST-LEARN.md) | [Analytics](../playbooks/analytics.html) · Sim: Analytics | D3 |
+| 18 | DR — RTO/RPO, backup & restore vs. pilot light vs. warm standby vs. multi-site | [12 Architecture](../12-Architecture-Patterns/FAST-LEARN.md) | [Architecture](../playbooks/architecture.html) · Sim: Architecture Patterns | D2 |
+| 19 | Reference patterns — three-tier, event-driven, serverless, microservices, caching | [12 Architecture](../12-Architecture-Patterns/README.md) | Sim: Architecture Patterns | D3 |
+| 20 | Cost levers — Compute Optimizer, right-sizing, storage tiering, data transfer | [13 Cost](../13-Cost-Optimization/FAST-LEARN.md) | [Cost](../playbooks/cost.html) · Sim: Cost Optimization | D4 |
+| 21 | Cost governance — Budgets, Cost Explorer, CUR, tagging, Organizations billing | [13 Cost](../13-Cost-Optimization/README.md) (governance) | Sim: Cost Optimization | D4 |
+| 22 | **Question mechanics** — constraint keywords, distractor anatomy, elimination, time budget | [14 Practice](../14-Practice/FAST-LEARN.md) | Sim: Quick practice (20 random) | all |
 
 ## Phase 2 · Days 23–33 — Second pass, score-driven
-
-Four fixed days, then seven you choose from the tracker.
 
 | Day | Topic |
 |---|---|
@@ -98,91 +65,35 @@ Four fixed days, then seven you choose from the tracker.
 | 24 | **Versus drill II** — database: RDS Multi-AZ vs. read replica vs. Aurora Global vs. cross-Region snapshot |
 | 25 | **Versus drill III** — security: WAF vs. NACL vs. SG vs. Shield vs. GuardDuty; KMS vs. CloudHSM |
 | 26 | **Versus drill IV** — networking: DX vs. VPN vs. TGW vs. peering vs. PrivateLink |
-| 27–33 | Your 7 lowest-scoring domains from the tracker, one per day. Re-read the module `README.md`, then run the simulator's weak-area drill. |
+| 27–33 | Your 7 weakest modules by the simulator's per-module accuracy, one per day: re-read that module's `README.md`, then Simulator → Weak-area drill. |
 
-Use the repo's own tooling here: [`simulator/index.html`](../simulator/index.html) has a weak-area drill that serves every question you have missed.
+Use each module's `DIAGRAMS.md` and the playbook cheat sheets for the versus drills.
 
 ## Phase 3 · Days 34–42 — Mock and review
 
 | Day | Topic |
 |---|---|
-| 34, 36, 38, 40 | **Mock sections** — 20 questions in 40 min from the 298-question bank, mixed domains |
-| 35, 37, 39, 41 | **Review day** — dissect every miss from the prior day: was it knowledge, or constraint-reading? |
+| 34, 36, 38, 40 | **Mock section** — Simulator → Quick practice (20 random), timed at 40 min: `study-timer.ps1 -Study 0 -Test 40 -Patch 0` |
+| 35, 37, 39, 41 | **Review** — every miss from the day before: knowledge gap, or constraint misread? |
 | 42 | Rebuild the trade-off tables from memory on a blank page. Anything you cannot reproduce goes to Day 43. |
-| 🕐 | **Three long blocks** (~2.5 h each) on the weekends of weeks 5, 6, 7 — full 65-question / 130-min mock, then review. Target: 80%+ on the third. |
+| 🕐 | **Three long blocks** (~2.5 h each) on the weekends of weeks 5, 6, 7 — Simulator → Full exam simulation (65 questions / 130 min), then review: `study-timer.ps1 -Mock`. Target 80%+ on the third. |
 
 ## Phase 4 · Days 43–45 — Taper
 
 | Day | Topic |
 |---|---|
 | 43 | Patch the gaps Day 42 exposed. Last day new material is allowed. |
-| 44 | Re-read only the Block C trade-off tables from all 22 content days. Nothing else. |
-| 45 | Exam logistics, the 5 numeric facts you keep forgetting, early night. **No studying.** |
+| 44 | Playbook cheat sheets and [Quick Reference](../docs/reference/QUICK-REFERENCE.md) only. |
+| 45 | Exam logistics, the 5 numbers you keep forgetting, early night. **No studying.** |
 
 ---
 
-## Progress tracker
+## Tracking
 
-Fill this in as you go. Phase 2's day assignments come straight out of the score column.
+The [simulator](../simulator/index.html) records accuracy per module and per attempt; that is the
+tracker. Phase 2 picks come from its weakest modules. Log full mocks in
+[14-Practice/TEST-RESULTS-TRACKER.md](../14-Practice/TEST-RESULTS-TRACKER.md).
 
-| Day | Topic | Test score | Weakest miss | Second pass? |
-|---|---|---|---|---|
-| 01 | Fundamentals + IAM | | | |
-| 02 | EC2 + pricing | | | |
-| 03 | ASG / ELB / serverless | | | |
-| 04 | S3 core | | | |
-| 05 | S3 advanced | | | |
-| 06 | EBS / EFS / FSx | | | |
-| 07 | RDS / Aurora | | | |
-| 08 | DynamoDB / caching | | | |
-| 09 | VPC core | | | |
-| 10 | Hybrid networking | | | |
-| 11 | Edge / DNS | | | |
-| 12 | Encryption / KMS | | | |
-| 13 | Threat detection | | | |
-| 14 | Decoupling | | | |
-| 15 | Observability | | | |
-| 16 | Migration | | | |
-| 17 | Analytics | | | |
-| 18 | DR strategies | | | |
-| 19 | Reference patterns | | | |
-| 20 | Cost levers | | | |
-| 21 | Cost governance | | | |
-| 22 | Question mechanics | | | |
-
-**Readiness signal:** consistently 80%+ on the long blocks, with no single exam domain under
-70%. Domain weights are D1 Secure 30% · D2 Resilient 26% · D3 High-Performing 24% · D4 Cost 20%,
-so a weak D1 costs you roughly 50% more than a weak D4.
-
----
-
-## Creating the next day's test
-
-1. Copy `templates/test-template.html` to `day-NN-test.html` (in this folder, not in `templates/`).
-2. Change the two asset paths from `test-styles.css` / `test-engine.js` to `templates/test-styles.css` / `templates/test-engine.js`.
-3. Edit `TEST_CONFIG` — give it a **unique** `storageKey`, or it will share saved progress with another test.
-4. Replace the `QUESTIONS` array.
-
-The question schema is identical to [`../simulator/questions.js`](../simulator/questions.js), so any question set already in this repo can be pasted in unchanged. Give `answer` two letters and the engine renders a `Select TWO` question automatically.
-
-### What the engine gives you
-
-- One question per screen, Prev/Next, jump palette, flag for review
-- Countdown timer with a visible warning in the last two minutes, auto-submit at zero
-- **Answers hidden until submit**, then score, pass/fail, per-domain breakdown, and a full answer key with explanations
-- **Retry missed** — re-runs only the questions you got wrong
-- Autosave to `localStorage`; closing the tab and reopening resumes the attempt
-- Keyboard: `1`–`5` or `A`–`E` to answer, `Enter` / arrows to navigate, `F` to flag
-- Dark mode, mobile layout, no internet or build step required
-
-For the Phase 3 long blocks, copy the template, set `timeLimit: 130 * 60`, and paste in 65 questions from `simulator/questions.js`.
-
-## Relationship to the rest of the repo
-
-The sprint is a **pacing layer**, not a replacement. Each day links to the module folders it
-condenses. When a test exposes a weak spot, the fix is that module's `README.md` or
-`FAST-LEARN.md` — not more sprint docs.
-
----
-
-> **Disclaimer:** All questions here are original items written for personal study based on documented AWS behaviour. They are **not** real AWS certification exam questions.
+**Readiness signal:** consistently 80%+ on the long blocks, with no exam domain under 70%.
+Domain weights are D1 Secure 30% · D2 Resilient 26% · D3 High-Performing 24% · D4 Cost 20%,
+so a weak D1 costs roughly 50% more than a weak D4.

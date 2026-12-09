@@ -4,7 +4,7 @@
 
 .DESCRIPTION
     Big-digit terminal countdown that walks the three phases of a sprint day,
-    beeps at every transition, and optionally opens the day's test in the browser
+    beeps at every transition, and optionally opens the simulator in the browser
     when the study phase ends.
 
     Space  pause / resume
@@ -17,7 +17,7 @@
 
 .EXAMPLE
     .\study-timer.ps1 -Day 1 -OpenTest
-    Same, but launches day-01-test.html (via markserv if it is up) at the test phase.
+    Same, but opens the simulator at the test phase.
 
 .EXAMPLE
     .\study-timer.ps1 -Mock
@@ -57,14 +57,14 @@ ${b}USAGE$r
                     [-Mock] [-OpenTest] [-BaseUrl <url>] [-Help]
 
 ${b}PARAMETERS$r
-  -Day <n>        Day number. Sets the title and the test URL. Default 0 (no day).
+  -Day <n>        Day number, shown in the title. Default 0 (no day).
   -Study <min>    Study phase length, minutes. Default 30. Fractions allowed.
   -Test <min>     Test phase length, minutes. Default 15.
   -Patch <min>    Patch phase length, minutes. Default 5.
                   A phase set to 0 is dropped from the plan.
   -Mock           Phase 3 long block instead: 130m mock exam, then 30m review.
-  -OpenTest       Open day-<nn>-test.html when the study phase ends.
-  -BaseUrl <url>  Where the test pages are served. Default http://localhost:8642
+  -OpenTest       Open the simulator when the study phase ends.
+  -BaseUrl <url>  Where the repo root is served. Default http://localhost:8642
   -Help           Show this and exit. --help works too.
 
 ${b}KEYS$r
@@ -74,7 +74,7 @@ ${b}KEYS$r
 
 ${b}EXAMPLES$r
   .\study-timer.ps1 -Day 1                             30 / 15 / 5
-  .\study-timer.ps1 -Day 1 -OpenTest                   ...and launch the day's test
+  .\study-timer.ps1 -Day 1 -OpenTest                   ...and open the simulator
   .\study-timer.ps1 -Mock                              130m mock, then 30m review
   .\study-timer.ps1 -Study 0.1 -Test 0.1 -Patch 0.1    dry run
 
@@ -143,8 +143,8 @@ if ($Mock) {
   )
 } else {
   $phases = @(
-    @{ Name = 'STUDY';  Minutes = $Study; Color = '38;5;39';  Note = 'Read the doc. Unknowns go in the Parking Lot.' }
-    @{ Name = 'TEST';   Minutes = $Test;  Color = '38;5;208'; Note = 'No notes. Submit, then read every explanation.' }
+    @{ Name = 'STUDY';  Minutes = $Study; Color = '38;5;39';  Note = 'Read the day''s material. Unknowns go on a scratch list.' }
+    @{ Name = 'TEST';   Minutes = $Test;  Color = '38;5;208'; Note = 'Playbook quiz, then the simulator module. Read every explanation.' }
     @{ Name = 'PATCH';  Minutes = $Patch; Color = '38;5;78';  Note = 'Each miss: find the one line that would have prevented it.' }
   )
 }
@@ -153,7 +153,7 @@ if ($Mock) {
 $phases = @($phases | Where-Object { $_.Minutes -gt 0 })
 
 $dayLabel = if ($Day -gt 0) { 'Day {0:00}' -f $Day } else { 'Sprint' }
-$testUrl  = if ($Day -gt 0) { "$BaseUrl/day-{0:00}-test.html" -f $Day } else { $null }
+$testUrl  = "$BaseUrl/simulator/index.html"
 
 function Alert([string]$title) {
   try { foreach ($f in 880, 1175, 1568) { [Console]::Beep($f, 160) } } catch { }
