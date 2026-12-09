@@ -6,6 +6,13 @@ baseurl: "/saa-c03-sprint"
 # GitHub Pages settings
 theme: null
 
+# Markdown pages have no front matter; give them the site layout.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
 # Exclude unnecessary files from build
 exclude:
   - scripts/
