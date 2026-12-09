@@ -1,0 +1,9 @@
+# Local overrides for `jekyll serve`. GitHub Pages enables these plugins
+# implicitly; a plain Jekyll install does not, so Markdown pages without
+# front matter would be copied raw instead of rendered.
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
