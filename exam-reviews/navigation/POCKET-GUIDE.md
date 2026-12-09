@@ -155,14 +155,13 @@
 
 ---
 
-## 📊 TEST SCORES
+## 📊 TEST WEAK AREAS (reference set)
 
-Test 1: 52% ❌ (Resilient, High-Perf weak)  
-Test 2: 75% ⚠️ (Security weak)  
-Test 3: 80% ✅ (Cost-Opt weak)  
-Test 4: 75% ⚠️ (Cost-Opt weak)  
-Test 5: 65% ❌ (High-Perf weak)  
-**Average: 69.5%** (Need 85%+)
+Test 1: Resilient, High-Perf  
+Test 2: Security  
+Test 3: Cost-Opt  
+Test 4: Cost-Opt  
+Test 5: High-Perf  
 
 ---
 

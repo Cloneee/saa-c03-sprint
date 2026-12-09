@@ -176,16 +176,14 @@ Pre-Exam Essential:  30 minutes (quick refs only)
 
 ---
 
-## 📊 TEST PERFORMANCE SNAPSHOT
+## 📊 TEST WEAKNESS SNAPSHOT (reference set)
 
 ```
-Test 1: ████░░░░░░ 52% ❌ FAIL   | Weakness: Resilient, High-Perf
-Test 2: ███████░░░ 75% ⚠️ PASS  | Weakness: Security
-Test 3: ████████░░ 80% ✅ PASS  | Weakness: Cost-Opt
-Test 4: ███████░░░ 75% ⚠️ PASS  | Weakness: Cost-Opt
-Test 5: ██████░░░░ 65% ❌ FAIL   | Weakness: High-Perf
-        ──────────
-Average: ███████░░░ 69.5% ⚠️     | Need: 85%+ for confidence
+Test 1: Resilient, High-Perf
+Test 2: Security
+Test 3: Cost-Opt
+Test 4: Cost-Opt
+Test 5: High-Perf
 ```
 
 ---

@@ -49,17 +49,15 @@ Then go to: **[navigation/00-CATEGORIZATION-INDEX.md](navigation/00-CATEGORIZATI
 
 ---
 
-## 📊 Test Scores
+## 📊 Test Reviews (reference set)
 
-| Test | Score | Folder | Review Type |
-|------|-------|--------|-------------|
-| Test 1 | 52% ❌ | complete-reviews/ | HIGH PRIORITY |
-| Test 2 | 75% ⚠️ | condensed-reviews/ | Medium priority |
-| Test 3 | 80% ✅ | condensed-reviews/ | Learn what worked |
-| Test 4 | 75% ⚠️ | condensed-reviews/ | Medium priority |
-| Test 5 | 65% ❌ | complete-reviews/ | HIGH PRIORITY |
-
-**Average: 69.5%** - Need 85%+ to be exam ready
+| Test | Folder | Review Type |
+|------|--------|-------------|
+| Test 1 | complete-reviews/ | HIGH PRIORITY |
+| Test 2 | condensed-reviews/ | Medium priority |
+| Test 3 | condensed-reviews/ | Learn what worked |
+| Test 4 | condensed-reviews/ | Medium priority |
+| Test 5 | complete-reviews/ | HIGH PRIORITY |
 
 ---
 

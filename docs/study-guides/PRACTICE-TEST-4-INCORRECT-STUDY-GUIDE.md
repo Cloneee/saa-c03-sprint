@@ -1,7 +1,6 @@
 # 🎯 Practice Test 4 - Incorrect Areas Study Guide
 
-**Test Performance**: 49/65 (75.38%) - FAIL  
-**Date**: March 1, 2026  
+**Source**: original author's Practice Test 4 (reference set)  
 **Passing Score**: 72% (≥720/1000)
 
 ---

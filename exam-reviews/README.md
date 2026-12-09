@@ -95,18 +95,13 @@ Visual guide to folder organization and file relationships.
 
 ---
 
-## 📊 Test Results Summary
+## 📊 Your Test Results
 
-| Test | Score | Status | Key Weakness |
-|------|-------|--------|--------------|
-| Practice Test 1 | 34/65 (52%) | ❌ FAIL | Resilient, High-Performance |
-| Practice Test 2 | 49/65 (75%) | ⚠️ PASS | Security |
-| Practice Test 3 | 52/65 (80%) | ✅ PASS | Cost Optimization |
-| Practice Test 4 | 49/65 (75%) | ⚠️ PASS | Cost Optimization |
-| Practice Test 5 | 42/65 (65%) | ❌ FAIL | High-Performance |
-| **Average** | **69.5%** | **⚠️ Not Ready** | Need 85%+ to be confident |
+| Test | Date | Score | Status | Weakest Domain |
+|------|------|-------|--------|----------------|
+| — | — | — | — | — |
 
-**Status:** Need 2-3 more weeks of focused study before exam.
+> The reviews in this folder come from the original author's Whizlabs Practice Tests 1–7 and are kept as a reference set. Record your own attempts here or in [14-Practice/TEST-RESULTS-TRACKER.md](../14-Practice/TEST-RESULTS-TRACKER.md).
 
 ---
 
@@ -243,9 +238,9 @@ Use this to track your review progress:
 ## 📝 Last Updated
 
 **Date:** March 2, 2026  
-**Tests Completed:** 5 of 6  
-**Exam Ready:** Not yet (need 2-3 weeks)  
-**Next Milestone:** Complete Practice Test 6
+**Tests Completed:** 0  
+**Exam Ready:** —  
+**Next Milestone:** —
 
 ---
 

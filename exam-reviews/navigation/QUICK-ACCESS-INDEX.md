@@ -40,27 +40,22 @@
 ### 3. **Individual Test Condensed Reviews** 📝
 
 #### Practice-Test-1-Review-Condensed.md
-**Score:** 34/65 (52%) ❌ FAILED  
 **Focus:** Resilient (42%), High-Performing (47%)  
 **Key learnings:** ECS basics, S3 fundamentals, RDS Multi-AZ, CloudFront
 
 #### Practice-Test-2-Review-Condensed.md
-**Score:** 49/65 (75%) ⚠️ BORDERLINE  
 **Focus:** Secure (56%) - dropped from Test 1  
 **Key learnings:** CloudFront+ACM region, RDS IAM auth, Secrets Manager, DAX
 
 #### Practice-Test-3-Review-Condensed.md
-**Score:** 52/65 (80%) ✅ PASS  
 **Focus:** Cost-Optimized (63%)  
 **Key learnings:** Glacier migrations, FSx variants, IAM evaluation, Transit Gateway
 
 #### Practice-Test-4-Review-Condensed.md
-**Score:** 49/65 (75%) ⚠️ BORDERLINE  
 **Focus:** Cost-Optimized (60%)  
 **Key learnings:** S3 Requester Pays, Glacier retrieval, RI scopes, Auto Scaling
 
 #### Practice-Test-5-Review-Condensed.md
-**Score:** 42/65 (65%) ❌ FAILED  
 **Focus:** High-Performing (43%) - CATASTROPHIC drop  
 **Key learnings:** CloudWatch agent, ECS deployment, S3 performance, Analytics services
 

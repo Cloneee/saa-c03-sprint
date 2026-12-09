@@ -4,17 +4,15 @@
 
 ---
 
-## Test Scores Overview
+## Test Weak Areas (reference set)
 
-| Test | Score | Status | Key Weakness |
-|------|-------|--------|--------------|
-| Test 1 | 34/65 (52%) | ❌ FAIL | Resilient (42%), High-Perf (47%) |
-| Test 2 | 49/65 (75%) | ⚠️ PASS | Secure (56%) |
-| Test 3 | 52/65 (80%) | ✅ PASS | Cost-Opt (63%) |
-| Test 4 | 49/65 (75%) | ⚠️ PASS | Cost-Opt (60%) |
-| Test 5 | 42/65 (65%) | ❌ FAIL | High-Perf (43%) - CATASTROPHIC |
-
-**Pattern:** Inconsistent performance, High-Performing architecture is major weakness
+| Test | Key Weakness |
+|------|--------------|
+| Test 1 | Resilient, High-Perf |
+| Test 2 | Secure |
+| Test 3 | Cost-Opt |
+| Test 4 | Cost-Opt |
+| Test 5 | High-Perf |
 
 ---
 

@@ -54,13 +54,13 @@ This folder contains **5 main categories** of study materials from practice test
 **Time Required:** 2-4 hours per test  
 **Best For:** Understanding mistakes in detail, learning thoroughly
 
-| File | Score | Status | Read Time | Key Weakness |
-|------|-------|--------|-----------|--------------|
-| **[Practice-Test-1-Review.md](Practice-Test-1-Review.md)** | 34/65 (52%) | ❌ FAIL | 4 hrs | Resilient (42%), High-Perf (47%) |
-| **[Practice-Test-2-Review.md](Practice-Test-2-Review.md)** | 49/65 (75%) | ⚠️ PASS | 2.5 hrs | Secure (56%) |
-| **[Practice-Test-3-Review.md](Practice-Test-3-Review.md)** | 52/65 (80%) | ✅ PASS | 2 hrs | Cost-Opt (63%) |
-| **[Practice-Test-4-Review.md](Practice-Test-4-Review.md)** | 49/65 (75%) | ⚠️ PASS | 3 hrs | Cost-Opt (60%) |
-| **[Practice-Test-5-Review.md](Practice-Test-5-Review.md)** | 42/65 (65%) | ❌ FAIL | 2.5 hrs | High-Perf (43%) |
+| File | Read Time | Key Weakness |
+|------|-----------|--------------|
+| **[Practice-Test-1-Review.md](Practice-Test-1-Review.md)** | 4 hrs | Resilient, High-Perf |
+| **[Practice-Test-2-Review.md](Practice-Test-2-Review.md)** | 2.5 hrs | Secure |
+| **[Practice-Test-3-Review.md](Practice-Test-3-Review.md)** | 2 hrs | Cost-Opt |
+| **[Practice-Test-4-Review.md](Practice-Test-4-Review.md)** | 3 hrs | Cost-Opt |
+| **[Practice-Test-5-Review.md](Practice-Test-5-Review.md)** | 2.5 hrs | High-Perf |
 
 **Characteristics:**
 - ✅ Full question context (without actual questions)
@@ -78,13 +78,13 @@ This folder contains **5 main categories** of study materials from practice test
 **Time Required:** 20-40 minutes per test  
 **Best For:** Quick review, focused study, time-constrained learning
 
-| File | Score | Status | Read Time | vs. Complete Version |
-|------|-------|--------|-----------|---------------------|
-| **[Practice-Test-1-Review-Condensed.md](Practice-Test-1-Review-Condensed.md)** | 34/65 (52%) | ❌ FAIL | 40 min | 8,245 lines → concise |
-| **[Practice-Test-2-Review-Condensed.md](Practice-Test-2-Review-Condensed.md)** | 49/65 (75%) | ⚠️ PASS | 25 min | 1,410 lines → concise |
-| **[Practice-Test-3-Review-Condensed.md](Practice-Test-3-Review-Condensed.md)** | 52/65 (80%) | ✅ PASS | 20 min | 1,125 lines → concise |
-| **[Practice-Test-4-Review-Condensed.md](Practice-Test-4-Review-Condensed.md)** | 49/65 (75%) | ⚠️ PASS | 30 min | 2,316 lines → concise |
-| **[Practice-Test-5-Review-Condensed.md](Practice-Test-5-Review-Condensed.md)** | 42/65 (65%) | ❌ FAIL | 25 min | 1,449 lines → concise |
+| File | Read Time | vs. Complete Version |
+|------|-----------|---------------------|
+| **[Practice-Test-1-Review-Condensed.md](Practice-Test-1-Review-Condensed.md)** | 40 min | 8,245 lines → concise |
+| **[Practice-Test-2-Review-Condensed.md](Practice-Test-2-Review-Condensed.md)** | 25 min | 1,410 lines → concise |
+| **[Practice-Test-3-Review-Condensed.md](Practice-Test-3-Review-Condensed.md)** | 20 min | 1,125 lines → concise |
+| **[Practice-Test-4-Review-Condensed.md](Practice-Test-4-Review-Condensed.md)** | 30 min | 2,316 lines → concise |
+| **[Practice-Test-5-Review-Condensed.md](Practice-Test-5-Review-Condensed.md)** | 25 min | 1,449 lines → concise |
 
 **What's Included:**
 - ✅ All wrong answers with corrections

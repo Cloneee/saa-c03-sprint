@@ -252,8 +252,6 @@ Before taking the actual exam:
 
 > "Every expert was once a beginner. Every mistake is a learning opportunity."
 
-> "You've already completed 7 practice tests. You're 70% there!"
-
 > "These reinforcement questions target your exact weak areas. Master these, and you'll be exam-ready."
 
 **Keep going! You've got this! 🎯**
