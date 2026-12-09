@@ -22,7 +22,6 @@ exclude:
   - CONTRIBUTING.md
   - CONTRIBUTORS.md
   - SECURITY.md
-  - CONTENT-POLICY.md
   - Gemfile
   - Gemfile.lock
   - node_modules/
