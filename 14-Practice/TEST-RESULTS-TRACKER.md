@@ -5,6 +5,16 @@ Use this template to track your practice test results and identify weak areas th
 
 ---
 
+## Playbook Quiz Log
+
+One row per quiz attempt. Misses = question numbers (the red dots on the quiz result screen, in order).
+
+| Logged | Module | Playbook | Score | % | Misses |
+|--------|--------|----------|-------|---|--------|
+| 2026-12-10 | 01 | [AWS Fundamentals](../playbooks/fundamentals.html) | 18 / 20 | 90% | Q16 Service Quotas, Q19 ACM Region for CloudFront |
+
+---
+
 ## Test Attempt #1
 
 **Date**: ___________  
